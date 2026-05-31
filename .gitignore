@@ -1,0 +1,11 @@
+# 機密情報
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# エディタ/ツール
+.claude/
